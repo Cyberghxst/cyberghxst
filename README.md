@@ -26,7 +26,7 @@ When I'm not coding, I'm probably making music, riding my motorcycle, or plannin
 - **[erine](https://www.npmjs.com/package/erine)** — A Node.js framework to simplify the creation of Discord bots.
 - **[@tryforge/forge.music](https://www.npmjs.com/package/@tryforge/forge.music)** — Extension to add music functionality to your ForgeScript bot. 🎵
 - **[CocoaTreeDetection](https://github.com/Cyberghxst/CocoaTreeDetection)** — YOLOv8 model to detect cocoa trees with Python, OpenCV and PiCamera2 on a Raspberry Pi 4. 🌱
-- **micropyc** *(private for now)* — A MicroPython-style compiler for the PIC16F877A microcontroller, with a local IDE. Write Python-like code with `Pin`, `ADC` and `PWM`, plus `if`/`while`/`for`, `break`/`continue` and functions, and it compiles all the way down to an Intel HEX file, no external toolchain.
+- **[micropyc](https://github.com/Cyberghxst/micropyc)** — A MicroPython-style compiler for the PIC16F877A microcontroller, with a local IDE. Write Python-like code with `Pin`, `ADC`, `PWM` and `UART`, plus classes, lists, strings and 16-bit integers, and it compiles all the way down to an Intel HEX file, no external toolchain. Experimental: validated by its test suite, hardware validation in progress.
 - **masterprog-py** *(in progress)* — A Python + tkinter recreation of the MASTERPROG PIC programmer software for Linux Mint. The HID protocol was extracted from the original program (PICkit 2 compatible), and device detection, voltage reading and communication checks are already confirmed on real hardware.
 
 ## 🧰 Stack & tools
